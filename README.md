@@ -1,6 +1,13 @@
 🦖 DINO ESCAPE
 A 2D adventure maze game built with **Scratch** as a project for Harvard's **CS50 Introduction to Computer Science**.
 
+📸 Screenshots
+Main Game
+![DINO ESCAPE - Main Game](assets/screenshot.png)
+
+Gameplay
+![DINO ESCAPE - Gameplay](assets/gameplay.png)
+
 🎮 About the Game
 You are an explorer stranded on a dinosaur-infested island. Explore the island, collect the items you need, avoid dangerous dinosaurs, and find your way to the escape boat!
 
